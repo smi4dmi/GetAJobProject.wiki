@@ -56,198 +56,155 @@ The following components and functions should not be tested:
 * Blog Page
 
 ### Test Plan and Strategy
-
-![TestPlanTableUntitled](https://user-images.githubusercontent.com/99080245/185109991-8352587b-64c6-43fa-80bd-7673512b6bd0.png)
-
+![TestPlanTableUntitled](https://user-images.githubusercontent.com/99080245/185116460-4d43a7e3-c975-4434-a895-fe0f17ac4d70.png)
 
 
-
-Functional testing
-
-Test objective
-
-Ensure proper target-of-test functionality
-
-Technique
-
-Execute each test scenario, test case or function, using valid and invalid data, to verify the following::
-
-The expected result occur when valid data is used
-
-The appropriate error or warning messages are displayed when invalid data is used
-
-Each rule is properly applied
-
-Entry criteria
-
-Requirements are written and approved by all participants
-
-The app construction is completed
-
-Necessary devices, instruments and other equipment are acquired
-
-The test environment is prepared, and the application is released to the test environment
-
-Completion criteria
-
-All the planned tests are performed
-
-The ratio of PASSED TCs to ALL is at least 0.85
-
-There are no show-stoppers
-
-All the errors oh high priority and/or critical and serious severity are fixed
-
-The test results are evaluated, discussed and approved
-
- 
-
-Test Procedure
+### Test Procedure
 
 The procedure assumes the next points:
 
-Writing TCs for manual testing according to requirements
+* Writing TCs for manual testing according to requirements
 
-Assessment of requirements coverage by TCs using traceability matrix
+* Assessment of requirements coverage by TCs using traceability matrix
 
-Optimization of TCs set if necessity
+* Optimization of TCs set if necessity
 
-TCs execution
+* TCs execution
 
-Reporting of found software bugs
+* Reporting of found software bugs
 
 The main testing types that would be executed:
 
-Functional testing (exploratory and via TCs)
+* Functional testing (exploratory and via TCs)
 
-UI testing
+* UI testing
 
-REST API testing (NewBook API Description: [Newbook API description](https://newbookalliance.github.io/API/)  )
+* REST API testing (NewBook API Description: [Newbook API description](https://newbookalliance.github.io/API/)  )
 
-Browser compatibility testing (Chrome, Opera, Edge, Mozilla)
+* Browser compatibility testing (Chrome, Opera, Edge, Mozilla)
 
-Performance testing
+* Performance testing
 
-Regression testing
+* Regression testing
 
 During this test round the next types of testing will NOT be applied:
 
-Security testing
+* Security testing
 
-Usability testing
+* Usability testing
 
-Bug reports
+**Bug reports**
 
 Defect Severity is classified into four categories:
 
-Critical (blocker) – crashing, freezing, data loss/corruption – no work around
+* **Critical (blocker)** – crashing, freezing, data loss/corruption – no work around
 
-Serious – failure of the system, but there are some processing alternatives which allow further operations (work around)
+* **Serious** – failure of the system, but there are some processing alternatives which allow further operations (work around)
 
-Minor – does not result in failure but cause the system to show incorrect, incomplete or inconsistent result
+* **Minor** – does not result in failure but cause the system to show incorrect, incomplete or inconsistent result
 
-Enchantment – kind of suggestion, it is not a bug at all (some things nice to have)
+* **Enchantment** – kind of suggestion, it is not a bug at all (some things nice to have)
 
 The information that is mandatory in bug report:
 
-The software product name
+* The software product name
 
-Build number
+* Build number
 
-Environment (browser + platform)
+* Environment (browser + platform)
 
-Short description
+* Short description
 
-Steps to reproduce
+* Steps to reproduce
 
-Severity
+* Severity
 
-Priority
+* Priority
 
-Status
+* Status
 
-Attachments if applicable (screenshot and/or video capture, browser logs)
+* Attachments if applicable (screenshot and/or video capture, browser logs)
 
-Resources
+### Resources
 
-Tools:
+**Tools:**
 
-Bug Tracking – Jira
+* Bug Tracking – Jira
 
-Test Cases – Testrail
+* Test Cases – Testrail
 
-Test Plan – Confluence
+* Test Plan – Confluence
 
-The list of browsers:
+**The list of browsers:**
 
-Google Chrome
+* Google Chrome
 
-Mozilla FireFox
+* Mozilla FireFox
 
-MS Edge
+* MS Edge
 
-The criteria of quality
+### The criteria of quality
 
 The product should operate according to the requirements and the functional specification (if present)
 
 The product should not contain critical bugs and blocking defects (show stoppers) in the final version of the product
 
-Testing process risks
+### Testing process risks
 
-The next issues may influence testing works
+The next issues may influence testing works:
 
-changes and modifications of the software product that were not planned and discussed with the test team beforehand
+* changes and modifications of the software product that were not planned and discussed with the test team beforehand
 
-changes in the software requirements that were not planned and discussed with the test team beforehand
+* changes in the software requirements that were not planned and discussed with the test team beforehand
 
-delays in correcting/fixing bugs
+* delays in correcting/fixing bugs
 
-delays in delivering new builds to the test team
+* delays in delivering new builds to the test team
 
-Test team expectations
+### Test team expectations
 
-The test team must be provided with valid, updated documentation during whole testing process
+* The test team must be provided with valid, updated documentation during whole testing process
 
-All the required equipment, instruments, devices and software (TMS, BTS, etc.) must be acquired and prepared before the beginning of the testing process
+* All the required equipment, instruments, devices and software (TMS, BTS, etc.) must be acquired and prepared before the beginning of the testing process
 
-All show-stopping bugs must be fixed as soon as possible
+* All show-stopping bugs must be fixed as soon as possible
 
-Release notes should be added to each software release to the test team. The note must explain which elements, functions and features were added to the program and how these additions affect the software
+* Release notes should be added to each software release to the test team. The note must explain which elements, functions and features were added to the program and how these additions affect the software
 
-The developers should fix all the bugs in the software modules before releasing a new version
+* The developers should fix all the bugs in the software modules before releasing a new version
 
-Responsibilities of test team members
+### Responsibilities of test team members
 
-Project manager
+**Project manager**
 
-managing the whole testing process
+* managing the whole testing process
 
-providing all the needed resources for the testing activities
+* providing all the needed resources for the testing activities
 
-QA tech lead
+**QA tech lead**
 
-managing the QA team from a technical perspective
+* managing the QA team from a technical perspective
 
-analyzing the tasks and distributing them between team members
+* analyzing the tasks and distributing them between team members
 
-communicating with the client team and discussing all issues, providing recommendations before an update or release
+* communicating with the client team and discussing all issues, providing recommendations before an update or release
 
-experience in participation of different SDLC models like Agile, Scrum, Kanban, Sequential, Iterative and Incremental
+* experience in participation of different SDLC models like Agile, Scrum, Kanban, Sequential, Iterative and Incremental
 
-creating test documentation, including test cases, test plans, etc
+* creating test documentation, including test cases, test plans, etc
 
-proposing best practices and tools for a project
+* proposing best practices and tools for a project
 
-QA Engineer
+**QA Engineer**
 
-QA process/logging found bugs into the approved bug tracking system
+* QA process/logging found bugs into the approved bug tracking system
 
-Deliverables
+### Deliverables
 
-Test Plan
+* Test Plan
 
-List of requirements
+* List of requirements
 
-Set of TCs
+* Set of TCs
 
-Bug reports and reports regarding the testing progress
+* Bug reports and reports regarding the testing progress
