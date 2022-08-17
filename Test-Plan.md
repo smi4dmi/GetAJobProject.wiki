@@ -1,4 +1,3 @@
-## Test Plan
 ### General
 
 Info: Test Plan describes TestingAct task
