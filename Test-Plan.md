@@ -1,7 +1,4 @@
-# TestingAct
 ## Test Plan
-AUT is NewBook.
-
 ### General
 
 Info: Test Plan describes TestingAct task
