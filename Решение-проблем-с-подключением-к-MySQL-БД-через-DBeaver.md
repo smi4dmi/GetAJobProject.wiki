@@ -8,6 +8,7 @@
 
 В DBeaver, в "Connection settings", на вкладке "Driver properties" изменить значение параметра "allowPublicKeyRetrieval" на TRUE и перезапустить соединение.
 
-![DBConnectivity](https://user-images.githubusercontent.com/99080245/189120018-d3ba7769-7d52-48e2-ad94-ad8dac2e78e3.png)
+![DBConnectivity](https://user-images.githubusercontent.com/99080245/189120201-5d9e86ab-37d4-4744-bfc4-fbf6f95b9349.png)
+
 
 
