@@ -10,7 +10,7 @@
 
 ![DBConnectivity](https://user-images.githubusercontent.com/99080245/189120201-5d9e86ab-37d4-4744-bfc4-fbf6f95b9349.png)
 
-2. Другая возможная ошибка, которая не дает подключиться к серверу MySQL связана с аутентификацией пользователя root на сервере localhost.
+2. Другая возможная ошибка, которая  может возникнуть и не позволит подключиться к серверу MySQL связана с аутентификацией пользователя root на сервере localhost.
 
 **`Access denied for user 'root'@'localhost' (using password: YES)`**
 
