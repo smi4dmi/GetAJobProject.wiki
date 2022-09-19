@@ -14,5 +14,18 @@
 
 **`Access denied for user 'root'@'localhost' (using password: YES)`**
 
+Возникает она из-за типа аутентификации, отличного от `mysql_native_password`.
+Проверить используемый тип можно через запрос:
+
+`SELECT user, authentication_string, plugin, host FROM mysql.user;`
+
+В поле "plugin" будет указан используемый тип.
+Для разрешения соединения указанному пользователю с указанным паролем я использовал запрос на обновление:
+
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'Your-Root-Password';`
+
+`FLUSH PRIVILEGES;`
+
+После исправления ошибок, подключение через DBeaver происходит без проблем.
 
 
