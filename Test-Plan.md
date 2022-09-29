@@ -100,7 +100,7 @@ Defect Severity is classified into four categories:
 
 * **Minor** – does not result in failure but cause the system to show incorrect, incomplete or inconsistent result
 
-* **Enchantment** – kind of suggestion, it is not a bug at all (some things nice to have)
+* **Enhancement** – kind of suggestion, it is not a bug at all (some things nice to have)
 
 The information that is mandatory in bug report:
 
